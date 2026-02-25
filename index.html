@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support für BriefingDE - Deine News-Aggregation App</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 800px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #333; background: #f8f9fa; }
+        header { text-align: center; margin-bottom: 40px; }
+        .app-icon { width: 80px; height: 80px; background: #007AFF; border-radius: 20px; margin: 0 auto 20px; display: flex; align-items: center; justify-content: center; color: white; font-size: 32px; font-weight: bold; }
+        h1 { color: #1d1d1f; margin: 0; }
+        h2 { color: #007AFF; border-bottom: 2px solid #007AFF; padding-bottom: 10px; }
+        .contact { background: white; padding: 20px; border-radius: 12px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); margin: 20px 0; }
+        form { display: flex; flex-direction: column; gap: 15px; }
+        input, textarea { padding: 12px; border: 1px solid #d2d2d7; border-radius: 8px; font-size: 16px; }
+        button { background: #007AFF; color: white; padding: 15px; border: none; border-radius: 8px; font-size: 18px; font-weight: 600; cursor: pointer; }
+        button:hover { background: #0056cc; }
+        ul { padding-left: 20px; }
+        @media (max-width: 600px) { body { padding: 15px; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="app-icon">BD</div>
+        <h1>Support für BriefingDE</h1>
+        <p>Willkommen bei der offiziellen Support-Seite der BriefingDE App.</p>
+    </header>
+
+    <section class="contact">
+        <h2>Kontakt aufnehmen</h2>
+        <p>Schreibe uns für Hilfe, Feedback oder Probleme. Wir antworten innerhalb 48 Stunden.</p>
+        <form action="https://formspree.io/f/xvzblgkv" method="POST">
+            <input type="text" name="name" placeholder="Dein Name" required>
+            <input type="email" name="email" placeholder="Deine E-Mail" required>
+            <textarea name="message" rows="5" placeholder="Beschreibe dein Problem oder deine Frage..." required></textarea>
+            <button type="submit">Support-Anfrage senden</button>
+        </form>
+        <p style="margin-top: 15px; font-size: 14px;">Oder per E-Mail: <a href="mailto:dxdotm-coding@øoutlook.com">support@briefingde.de</a></p>
+    </section>
+
+    <section>
+        <h2>Version & Updates</h2>
+        <p>Aktuelle Version: 1.0.0 (Stand Feb 2026). Schaue im App Store nach Updates.</p>
+    </section>
+
+    <footer style="text-align: center; margin-top: 40px; font-size: 14px; color: #86868b;">
+        &copy; 2026 BriefingDE. Alle Rechte vorbehalten.
+    </footer>
+</body>
+</html>
